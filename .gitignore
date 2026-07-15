@@ -1,0 +1,23 @@
+# Environment / secrets
+.env
+*.pem
+
+# Large raw Kaggle datasets (uploaded to Bronze S3 via scripts/aws_copy.sh, not tracked)
+data/*videos.csv
+
+# Lambda deployment artifacts
+function.zip
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
